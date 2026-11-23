@@ -3,5 +3,6 @@
   "enabledCssSnippets": [
     "hello",
     "zi-font"
-  ]
+  ],
+  "showRibbon": true
 }
