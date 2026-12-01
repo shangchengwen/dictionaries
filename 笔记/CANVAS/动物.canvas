@@ -1,0 +1,40 @@
+{
+	"nodes":[
+		{"id":"20f2255c43213c52","type":"text","text":"《尔雅》：**二足而羽谓之禽，四足而毛谓之兽**","x":-706,"y":-533,"width":484,"height":50},
+		{"id":"145f21f93bc8d031","type":"text","text":"蟲：动物的通称。《集韵·东韵》：“蟲，李阳冰曰：裸、毛、羽、麟、介之总称。”\n- 毛虫：披毛（虎、鹿、兽）\n- 羽虫：被羽（鸟、禽）\n- 鳞虫：有鳞（鱼、蛇、龙）\n- 介虫：有介（甲壳）—— 龟、蟹、蚌、螺、虾\n- 裸（倮 / 蠃）虫：无毛无鳞无壳，光皮（人、蛙、蚯蚓）","x":-251,"y":-1000,"width":533,"height":333},
+		{"id":"515f710e6a85c32a","type":"text","text":"- 最早的「虫（huǐ）」是象形，画一条蝮蛇（虺），蛇是最典型 “蠕动” 的生物；\n- 由此引申：**凡是会活动的动物，都归在虫的名下**","x":-713,"y":-415,"width":453,"height":195},
+		{"id":"e82392fe3884694d","type":"text","text":"象形","x":413,"y":-983,"width":250,"height":60,"color":"1"},
+		{"id":"15f5756f0a5cbd2b","type":"text","text":"指示","x":413,"y":-923,"width":250,"height":60,"color":"2"},
+		{"id":"1bdca266866a4385","type":"text","text":"会意","x":413,"y":-863,"width":250,"height":60,"color":"3"},
+		{"id":"b977ab1dcabd00ea","type":"text","text":"形声","x":413,"y":-803,"width":250,"height":60,"color":"4"},
+		{"id":"1e445d14ccdc6740","type":"text","text":"假借","x":413,"y":-743,"width":250,"height":60,"color":"5"},
+		{"id":"e1d7fbd9a701d01c","type":"text","text":"转注","x":413,"y":-683,"width":250,"height":60,"color":"6"},
+		{"id":"1503b626059ff47a","type":"text","text":"小篆里，下面那一笔是鸟爪；隶书、楷书把翅膀、爪子的线条慢慢拆开，变成四点，后人看着就像四只脚了。","x":309,"y":-520,"width":383,"height":105},
+		{"id":"46896d5155f14a6a","type":"text","text":"短尾鸟的总名","x":309,"y":-385,"width":250,"height":60},
+		{"id":"444dae2bd79decac","type":"text","text":"[@鸟@鳥 niǎo](说文解字套装全五册/1261-1440.md#@鸟@鳥%20niǎo)","x":-64,"y":-498,"width":250,"height":60,"color":"1"},
+		{"id":"c02f236462f1711d","type":"text","text":"[@隹 zhuī](说文解字套装全五册/1081-1260.md#@隹%20zhuī)","x":-64,"y":-415,"width":250,"height":60,"color":"1"},
+		{"id":"3d3e264b6d9da7dd","type":"text","text":"[@豕 shǐ](说文解字套装全五册/3061-3240.md#@豕%20shǐ)","x":-55,"y":-270,"width":250,"height":60,"color":"1"},
+		{"id":"b8fab77227c6c865","type":"text","text":"[@牛 niú](说文解字套装全五册/0361-0540.md#@牛%20niú)","x":-55,"y":-170,"width":250,"height":60,"color":"1"},
+		{"id":"3336b63c1e83d45e","type":"text","text":"[@羊 yánɡ](说文解字套装全五册/1261-1440.md#@羊%20yánɡ)","x":-55,"y":-90,"width":250,"height":60,"color":"1"},
+		{"id":"d95edc4046776204","type":"text","text":"[@马@馬 mǎ](说文解字套装全五册/3241-3420.md#@马@馬%20mǎ)","x":-55,"y":30,"width":250,"height":60,"color":"1"},
+		{"id":"abed7470735df152","type":"text","text":"[@鹿 lù](说文解字套装全五册/3241-3420.md#@鹿%20lù)","x":-55,"y":107,"width":250,"height":60,"color":"1"},
+		{"id":"db1859b3738bdd6b","type":"text","text":"[@虎 hǔ](说文解字套装全五册/1621-1800.md#@虎%20hǔ)","x":-55,"y":240,"width":250,"height":60,"color":"1"},
+		{"id":"9308a547c02ff81d","type":"text","text":"[@豸 zhì](说文解字套装全五册/3061-3240.md#@豸%20zhì)","x":-55,"y":330,"width":250,"height":60,"color":"1"},
+		{"id":"b968186ef67338f1","type":"text","text":"[@鱼@魚 yú](说文解字套装全五册/3961-4140.md#@鱼@魚%20yú)","x":308,"y":-210,"width":250,"height":60,"color":"1"},
+		{"id":"d01478b9163d9a26","type":"text","text":"[@虫 chóng](说文解字套装全五册/4501-4680.md#@虫%20chóng)","x":308,"y":-130,"width":250,"height":60,"color":"1"},
+		{"id":"e052ed53b20364aa","type":"text","text":"[@犬 quǎn](说文解字套装全五册/3241-3420.md#@犬%20quǎn)(犭)","x":309,"y":60,"width":250,"height":60,"color":"1"},
+		{"id":"1e2972ebf0d5b079","type":"text","text":"[@兔 tù](说文解字套装全五册/3241-3420.md#@兔%20tù)","x":309,"y":150,"width":250,"height":60,"color":"1"},
+		{"id":"21d61227462008e3","type":"text","text":"会意字：走兔 逃逸","x":641,"y":150,"width":250,"height":60},
+		{"id":"d2a8e41c89ec44b2","type":"text","text":"会意字：由兔、由冖会意。兔字在冖字下，表示兔在覆罩之下不能跑，多屈折不伸","x":579,"y":240,"width":360,"height":120},
+		{"id":"9aa1342875adc0ed","type":"text","text":"[@冤 yuān](说文解字套装全五册/3241-3420.md#@冤%20yuān)","x":979,"y":270,"width":250,"height":60,"color":"3"},
+		{"id":"9d4c4dcae65494f7","type":"text","text":"[@逸 yì](说文解字套装全五册/3241-3420.md#@逸%20yì)","x":979,"y":150,"width":250,"height":60,"color":"3"}
+	],
+	"edges":[
+		{"id":"26ee68242a3027ae","fromNode":"21d61227462008e3","fromSide":"right","toNode":"9d4c4dcae65494f7","toSide":"left"},
+		{"id":"1a04d406980c594b","fromNode":"1e2972ebf0d5b079","fromSide":"right","toNode":"21d61227462008e3","toSide":"left"},
+		{"id":"349d3a6e692a6b91","fromNode":"1e2972ebf0d5b079","fromSide":"right","toNode":"d2a8e41c89ec44b2","toSide":"left"},
+		{"id":"58f9e4c95cfb2054","fromNode":"d2a8e41c89ec44b2","fromSide":"right","toNode":"9aa1342875adc0ed","toSide":"left"},
+		{"id":"8117ed6710c22c14","fromNode":"c02f236462f1711d","fromSide":"right","toNode":"46896d5155f14a6a","toSide":"left"},
+		{"id":"e72bd431417def34","fromNode":"444dae2bd79decac","fromSide":"right","toNode":"1503b626059ff47a","toSide":"left"}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"a9aa921f03e0f41f","type":"text","text":"象形","x":-552,"y":-820,"width":250,"height":60,"color":"1"},
+		{"id":"d1d87f585bbc5d08","type":"text","text":"指示","x":-552,"y":-760,"width":250,"height":60,"color":"2"},
+		{"id":"1a5b4192c84e0233","type":"text","text":"会意","x":-552,"y":-700,"width":250,"height":60,"color":"3"},
+		{"id":"1b820a456e536264","type":"text","text":"形声","x":-552,"y":-640,"width":250,"height":60,"color":"4"},
+		{"id":"14dec44a8d80ffd0","type":"text","text":"假借","x":-552,"y":-580,"width":250,"height":60,"color":"5"},
+		{"id":"06b975696f15bdc9","type":"text","text":"转注","x":-552,"y":-520,"width":250,"height":60,"color":"6"},
+		{"id":"4e03017628c8f7be","type":"text","text":"[@头@頭 tóu](说文解字套装全五册/2881-3060.md#@头@頭%20tóu)","x":-140,"y":-300,"width":250,"height":60,"color":"4"},
+		{"id":"46889de30a19fbe5","type":"text","text":"[@心 xīn](说文解字套装全五册/3421-3600.md#@心%20xīn)","x":-285,"y":100,"width":250,"height":60,"color":"1"},
+		{"id":"92d65328a367d40c","type":"text","text":"[@囟 xìn](说文解字套装全五册/3421-3600.md#@囟%20xìn)","x":-285,"y":-200,"width":250,"height":60,"color":"1"},
+		{"id":"bf7c7e94287146b7","type":"text","text":"[@口 kǒu](说文解字套装全五册/0361-0540.md#@口%20kǒu)","x":-285,"y":0,"width":250,"height":60,"color":"1"},
+		{"id":"049713f41f335f1b","type":"text","text":"[@目 mù](说文解字套装全五册/1081-1260.md#@目%20mù)","x":-285,"y":-100,"width":250,"height":60,"color":"1"},
+		{"id":"4820dc90fc536dad","x":-285,"y":540,"width":250,"height":60,"color":"1","type":"text","text":"[@肉 ròu](说文解字套装全五册/1261-1440.md#@肉%20ròu)"},
+		{"id":"9646e4ab39d5bea4","type":"text","text":"[@止 zhǐ](说文解字套装全五册/0541-0720.md#@止%20zhǐ)","x":-285,"y":420,"width":250,"height":60,"color":"1"},
+		{"id":"91ab112e386d6096","type":"text","text":"[@手 shǒu](说文解字套装全五册/4141-4320.md#@手%20shǒu)","x":-285,"y":270,"width":250,"height":60,"color":"1"},
+		{"id":"e82a183dd6202ce8","type":"text","text":"[@足 zú](说文解字套装全五册/0721-0900.md#@足%20zú)","x":20,"y":270,"width":250,"height":60,"color":"3"}
+	],
+	"edges":[]
+}
