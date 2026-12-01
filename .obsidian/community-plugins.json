@@ -1,5 +1,6 @@
 [
   "obsidian-git",
-  "obsidian-quiet-outline",
-  "custom-font-loader"
+  "custom-font-loader",
+  "obsidian-markmind",
+  "obsidian-quiet-outline"
 ]
