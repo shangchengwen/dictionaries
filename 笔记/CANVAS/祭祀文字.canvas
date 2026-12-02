@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"1ad9801c8acfd3fd","type":"text","text":"[@卜 bǔ](说文解字套装全五册/1081-1260.md#@卜%20bǔ)","x":-178,"y":-40,"width":250,"height":60,"color":"1"},
+		{"id":"657555c319cc1b10","type":"text","text":"[@爻 yáo](说文解字套装全五册/1081-1260.md#@爻%20yáo)","x":-178,"y":60,"width":250,"height":60,"color":"1"},
+		{"id":"2baf082e879f4836","type":"text","text":"[@示 shì](说文解字套装全五册/0001-0180.md#@示%20shì)","x":-178,"y":160,"width":250,"height":60,"color":"1"},
+		{"id":"50d5298369fc7d80","type":"text","text":"[@文 wén](说文解字套装全五册/2881-3060.md#@文%20wén)","x":260,"y":-40,"width":250,"height":60,"color":"1"},
+		{"id":"dc613ee274049508","type":"text","text":"[@字 zì](说文解字套装全五册/5041-5220.md#@字%20zì)","x":260,"y":60,"width":250,"height":60,"color":"3"},
+		{"id":"3229eee463dfa153","type":"text","text":"[@册@冊 cè](说文解字套装全五册/0721-0900.md#@册@冊%20cè)","x":260,"y":220,"width":250,"height":60,"color":"1"},
+		{"id":"175932f37684a93d","x":640,"y":-40,"width":250,"height":60,"color":"1","type":"text","text":"[@聿 yù](说文解字套装全五册/0901-1080.md#@聿%20yù)"},
+		{"id":"198803115c2c26d5","x":1000,"y":-40,"width":250,"height":60,"color":"3","type":"text","text":"[@笔@筆 bǐ](说文解字套装全五册/0901-1080.md#@笔@筆%20bǐ)"},
+		{"id":"0bddbd3e4501a5fc","x":10,"y":-400,"width":250,"height":60,"type":"text","text":"[@乀 fú](说文解字套装全五册/4321-4500.md#@乀%20fú)"},
+		{"id":"e8e27e5a446183d9","x":300,"y":-400,"width":250,"height":60,"type":"text","text":"[@丿 bì](说文解字套装全五册/4321-4500.md#@丿%20bì)"},
+		{"id":"3cb527c612aa799e","x":135,"y":-280,"width":250,"height":60,"type":"text","text":"[@乂 yì](说文解字套装全五册/4321-4500.md#@乂%20yì)"}
+	],
+	"edges":[
+		{"id":"f3df4d7bcad32dd6","fromNode":"175932f37684a93d","fromSide":"right","toNode":"198803115c2c26d5","toSide":"left"},
+		{"id":"10e437772a11acd6","fromNode":"0bddbd3e4501a5fc","fromSide":"bottom","toNode":"3cb527c612aa799e","toSide":"top"},
+		{"id":"9a588e8a70e91329","fromNode":"e8e27e5a446183d9","fromSide":"bottom","toNode":"3cb527c612aa799e","toSide":"top"}
+	]
+}

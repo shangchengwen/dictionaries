@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"a0dcb7b618a3aebe","type":"text","text":"[@囱 chuāng](说文解字套装全五册/3421-3600.md#@囱%20chuāng)","x":-170,"y":-360,"width":250,"height":60,"color":"1"},
+		{"id":"3586db551acf6d49","type":"text","text":"[@田 tián](说文解字套装全五册/4681-4860.md#@田%20tián)","x":-170,"y":-60,"width":250,"height":60,"color":"1"},
+		{"id":"a1d9d4c5188bf699","type":"text","text":"[@窗@窻](说文解字套装全五册/2341-2520.md#@窗@窻)","x":-170,"y":-250,"width":250,"height":60},
+		{"id":"fc174b001cdd7859","type":"text","text":"[@韭 jiǔ](说文解字套装全五册/2341-2520.md#@韭%20jiǔ)","x":-170,"y":240,"width":250,"height":60,"color":"1"},
+		{"id":"85c9d6070d19c98b","type":"text","text":"[@禾 hé](说文解字套装全五册/2341-2520.md#@禾%20hé)","x":-170,"y":140,"width":250,"height":60,"color":"1"},
+		{"id":"52b9e0ae7814de68","type":"text","text":"[@女 nǚ](说文解字套装全五册/4141-4320.md#@女%20nǚ)","x":180,"y":0,"width":250,"height":60,"color":"1"},
+		{"id":"78d0e70801a07110","type":"text","text":"[@男 nán](说文解字套装全五册/4861-5040.md#@男%20nán)","x":180,"y":-90,"width":250,"height":60,"color":"3"},
+		{"id":"8aba80ab702098f5","type":"text","text":"[@宀 mián](说文解字套装全五册/2341-2520.md#@宀%20mián)","x":-170,"y":-720,"width":250,"height":60,"color":"1"},
+		{"id":"003c25ff9d52bc97","type":"text","text":"[@穴](说文解字套装全五册/2341-2520.md#@穴)","x":-170,"y":-640,"width":250,"height":60,"color":"1"},
+		{"id":"cb39a4c91ebb7acc","type":"text","text":"[@广 guǎng yǎn](说文解字套装全五册/3061-3240.md#@广%20guǎng%20yǎn)","x":-480,"y":-720,"width":250,"height":60,"color":"1"},
+		{"id":"9d4fb43cc70ab85d","type":"text","text":"家 宅 室 安","x":160,"y":-720,"width":250,"height":60},
+		{"id":"c12281be9215ccb3","type":"text","text":"[@牖 yǒu](说文解字套装全五册/2341-2520.md#@牖%20yǒu)","x":180,"y":-250,"width":250,"height":60},
+		{"id":"bb05dfa0cf09dc66","type":"text","text":"在墙壁上的叫牖，在屋顶上的叫囱","x":180,"y":-360,"width":373,"height":60},
+		{"id":"919ef2a8f9a38977","type":"text","text":"[@厂 chǎng hǎn](说文解字套装全五册/3061-3240.md#@厂%20chǎng%20hǎn)","x":-480,"y":-640,"width":250,"height":60,"color":"1"},
+		{"id":"0e82a83f52575f64","type":"text","text":"象形","x":-88,"y":-1195,"width":250,"height":60,"color":"1"},
+		{"id":"ecdd1b729338a92f","type":"text","text":"指示","x":-88,"y":-1135,"width":250,"height":60,"color":"2"},
+		{"id":"c712087a2f3d6344","type":"text","text":"会意","x":-88,"y":-1075,"width":250,"height":60,"color":"3"},
+		{"id":"a7d38c13cfdf58da","type":"text","text":"形声","x":-88,"y":-1015,"width":250,"height":60,"color":"4"},
+		{"id":"dd963073c2fbd2fb","type":"text","text":"假借","x":-88,"y":-955,"width":250,"height":60,"color":"5"},
+		{"id":"a1014e5e2e58c6de","type":"text","text":"转注","x":-88,"y":-895,"width":250,"height":60,"color":"6"}
+	],
+	"edges":[
+		{"id":"cb8b5f253d926812","fromNode":"bb05dfa0cf09dc66","fromSide":"left","toNode":"a0dcb7b618a3aebe","toSide":"right"},
+		{"id":"6c76b65d169a886f","fromNode":"a0dcb7b618a3aebe","fromSide":"bottom","toNode":"a1d9d4c5188bf699","toSide":"top"},
+		{"id":"d4805211662cd0fe","fromNode":"8aba80ab702098f5","fromSide":"right","toNode":"9d4fb43cc70ab85d","toSide":"left"}
+	]
+}

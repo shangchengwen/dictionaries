@@ -3,11 +3,8 @@
 		{"id":"958d94d244967886","type":"text","text":"[@日 rì](说文解字套装全五册/2161-2340.md#@日%20rì)","x":-188,"y":-184,"width":250,"height":60,"color":"1"},
 		{"id":"3747b626b617f048","type":"text","text":"[@月 yuè](说文解字套装全五册/2161-2340.md#@月%20yuè)","x":-188,"y":-100,"width":250,"height":60,"color":"1"},
 		{"id":"e666faf891c2419f","type":"text","text":"[@夕 xī](说文解字套装全五册/2161-2340.md#@夕%20xī)","x":120,"y":-130,"width":250,"height":60,"color":"1"},
-		{"id":"ca112816eb8f22a2","type":"text","text":"[@川 chuān](说文解字套装全五册/3781-3960.md#@川%20chuān)","x":120,"y":280,"width":250,"height":60,"color":"1"},
 		{"id":"695e2f103ba98f93","type":"text","text":"[@雨 yǔ](说文解字套装全五册/3961-4140.md#@雨%20yǔ)","x":-188,"y":80,"width":250,"height":60,"color":"1"},
 		{"id":"91268bf8a5eb46aa","type":"text","text":"[@山 shān](说文解字套装全五册/3061-3240.md#@山%20shān)","x":-188,"y":280,"width":250,"height":60,"color":"1"},
-		{"id":"4c1608d800e49d23","type":"text","text":"[@水 shuǐ](说文解字套装全五册/3601-3780.md#@水%20shuǐ)","x":120,"y":400,"width":250,"height":60,"color":"1"},
-		{"id":"94ec9c3fa276cef0","type":"text","text":"[@火 huǒ](说文解字套装全五册/3241-3420.md#@火%20huǒ)","x":440,"y":400,"width":250,"height":60,"color":"1"},
 		{"id":"b80d1cf4663767b3","type":"text","text":"[@石 shí](说文解字套装全五册/3061-3240.md#@石%20shí)","x":-188,"y":400,"width":250,"height":60,"color":"1"},
 		{"id":"cb93abcd0c669dff","type":"text","text":"[@金 jīn](说文解字套装全五册/4861-5040.md#@金%20jīn)","x":-188,"y":520,"width":250,"height":60},
 		{"id":"a72ee093cad273a8","type":"text","text":"[@玉 yù](说文解字套装全五册/0001-0180.md#@玉%20yù)","x":-188,"y":640,"width":250,"height":60,"color":"1"},
@@ -19,10 +16,17 @@
 		{"id":"df2c968dd3391d96","type":"text","text":"转注","x":-364,"y":-376,"width":250,"height":60,"color":"6"},
 		{"id":"1742ba284bda5c6b","type":"text","text":"[@天 tiān](说文解字套装全五册/0001-0180.md#@天%20tiān)","x":-614,"y":-154,"width":250,"height":60,"color":"3"},
 		{"id":"092a7a7e09cf8f66","type":"text","text":"[@土 tǔ](说文解字套装全五册/4681-4860.md#@土%20tǔ)","x":-614,"y":280,"width":250,"height":60,"color":"1"},
-		{"id":"7bf499db99a67bf5","x":120,"y":490,"width":250,"height":60,"color":"1","type":"text","text":"[@巜 kuài](说文解字套装全五册/3781-3960.md#@巜%20kuài)"},
-		{"id":"a69df8b1492ad235","type":"text","text":"甲文象玉块相连之形，上下均露出系玉的绳头。所连的玉块或三，或四，或五，后规范为三。楷书为了与“王”区别，在右边加了一点，写成“玉”","x":-243,"y":840,"width":360,"height":200}
+		{"id":"a69df8b1492ad235","type":"text","text":"甲文象玉块相连之形，上下均露出系玉的绳头。所连的玉块或三，或四，或五，后规范为三。楷书为了与“王”区别，在右边加了一点，写成“玉”","x":-243,"y":840,"width":360,"height":200},
+		{"id":"b26d6b465cbcac8f","type":"text","text":"各种墙 基 壁 垣","x":-849,"y":516,"width":250,"height":60},
+		{"id":"ca112816eb8f22a2","type":"text","text":"[@川 chuān](说文解字套装全五册/3781-3960.md#@川%20chuān)","x":440,"y":280,"width":250,"height":60,"color":"1"},
+		{"id":"4c1608d800e49d23","type":"text","text":"[@水 shuǐ](说文解字套装全五册/3601-3780.md#@水%20shuǐ)","x":440,"y":400,"width":250,"height":60,"color":"1"},
+		{"id":"94ec9c3fa276cef0","type":"text","text":"[@火 huǒ](说文解字套装全五册/3241-3420.md#@火%20huǒ)","x":760,"y":400,"width":250,"height":60,"color":"1"},
+		{"id":"33fa5a8aff2bd9ac","x":440,"y":520,"width":250,"height":60,"color":"1","type":"text","text":"[@仌 bīng](说文解字套装全五册/3961-4140.md#@仌%20bīng)"},
+		{"id":"7bf499db99a67bf5","type":"text","text":"[@巜 kuài](说文解字套装全五册/3781-3960.md#@巜%20kuài)","x":440,"y":640,"width":250,"height":60,"color":"1"},
+		{"id":"1752c572a5a7b4cb","x":120,"y":280,"width":250,"height":60,"color":"1","type":"text","text":"[@谷 gǔ](说文解字套装全五册/3961-4140.md#@谷%20gǔ)"}
 	],
 	"edges":[
-		{"id":"d6aec0dad1b95d2b","fromNode":"a69df8b1492ad235","fromSide":"left","toNode":"a72ee093cad273a8","toSide":"right"}
+		{"id":"d6aec0dad1b95d2b","fromNode":"a69df8b1492ad235","fromSide":"left","toNode":"a72ee093cad273a8","toSide":"right"},
+		{"id":"60569f00acaacf6c","fromNode":"b26d6b465cbcac8f","fromSide":"top","toNode":"092a7a7e09cf8f66","toSide":"bottom"}
 	]
 }

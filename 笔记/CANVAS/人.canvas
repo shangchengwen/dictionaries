@@ -11,10 +11,16 @@
 		{"id":"92d65328a367d40c","type":"text","text":"[@囟 xìn](说文解字套装全五册/3421-3600.md#@囟%20xìn)","x":-285,"y":-200,"width":250,"height":60,"color":"1"},
 		{"id":"bf7c7e94287146b7","type":"text","text":"[@口 kǒu](说文解字套装全五册/0361-0540.md#@口%20kǒu)","x":-285,"y":0,"width":250,"height":60,"color":"1"},
 		{"id":"049713f41f335f1b","type":"text","text":"[@目 mù](说文解字套装全五册/1081-1260.md#@目%20mù)","x":-285,"y":-100,"width":250,"height":60,"color":"1"},
-		{"id":"4820dc90fc536dad","x":-285,"y":540,"width":250,"height":60,"color":"1","type":"text","text":"[@肉 ròu](说文解字套装全五册/1261-1440.md#@肉%20ròu)"},
-		{"id":"9646e4ab39d5bea4","type":"text","text":"[@止 zhǐ](说文解字套装全五册/0541-0720.md#@止%20zhǐ)","x":-285,"y":420,"width":250,"height":60,"color":"1"},
 		{"id":"91ab112e386d6096","type":"text","text":"[@手 shǒu](说文解字套装全五册/4141-4320.md#@手%20shǒu)","x":-285,"y":270,"width":250,"height":60,"color":"1"},
-		{"id":"e82a183dd6202ce8","type":"text","text":"[@足 zú](说文解字套装全五册/0721-0900.md#@足%20zú)","x":20,"y":270,"width":250,"height":60,"color":"3"}
+		{"id":"05b4a4331c90d179","type":"text","text":"[@人 rén](说文解字套装全五册/2521-2700.md#@人%20rén)","x":-285,"y":-420,"width":250,"height":60,"color":"1"},
+		{"id":"9646e4ab39d5bea4","type":"text","text":"[@止 zhǐ](说文解字套装全五册/0541-0720.md#@止%20zhǐ)","x":-285,"y":680,"width":250,"height":60,"color":"1"},
+		{"id":"099f17ce9297b9ed","type":"text","text":"[@吕@呂 lǚ](说文解字套装全五册/2341-2520.md#@吕@呂%20lǚ)","x":-285,"y":440,"width":250,"height":60,"color":"1"},
+		{"id":"d136671aba6a8dbb","type":"text","text":"[@躬@躳 ɡōnɡ](说文解字套装全五册/2341-2520.md#@躬@躳%20ɡōnɡ)","x":60,"y":440,"width":250,"height":60,"color":"3"},
+		{"id":"5fda5a87206062af","x":-600,"y":270,"width":250,"height":60,"color":"1","type":"text","text":"[@又 yòu](说文解字套装全五册/0901-1080.md#@又%20yòu)"},
+		{"id":"e82a183dd6202ce8","type":"text","text":"[@足 zú](说文解字套装全五册/0721-0900.md#@足%20zú)","x":60,"y":680,"width":250,"height":60,"color":"3"},
+		{"id":"4820dc90fc536dad","type":"text","text":"[@肉 ròu](说文解字套装全五册/1261-1440.md#@肉%20ròu)","x":60,"y":110,"width":250,"height":50,"color":"1"}
 	],
-	"edges":[]
+	"edges":[
+		{"id":"fe3d807f5ba1a3ba","fromNode":"099f17ce9297b9ed","fromSide":"right","toNode":"d136671aba6a8dbb","toSide":"left"}
+	]
 }

@@ -9,7 +9,7 @@
   "ellipsis": false,
   "label_direction": "left",
   "drag_modify": false,
-  "locate_by_cursor": false,
+  "locate_by_cursor": true,
   "show_popover_key": "ctrlKey",
   "persist_md_states": true,
   "persist_md_cursor": true,
