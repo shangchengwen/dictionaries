@@ -19,11 +19,18 @@
 		{"id":"c712087a2f3d6344","type":"text","text":"会意","x":-88,"y":-1075,"width":250,"height":60,"color":"3"},
 		{"id":"a7d38c13cfdf58da","type":"text","text":"形声","x":-88,"y":-1015,"width":250,"height":60,"color":"4"},
 		{"id":"dd963073c2fbd2fb","type":"text","text":"假借","x":-88,"y":-955,"width":250,"height":60,"color":"5"},
-		{"id":"a1014e5e2e58c6de","type":"text","text":"转注","x":-88,"y":-895,"width":250,"height":60,"color":"6"}
+		{"id":"a1014e5e2e58c6de","type":"text","text":"转注","x":-88,"y":-895,"width":250,"height":60,"color":"6"},
+		{"id":"9ee126fce54543cc","type":"text","text":"[@冖 mì](说文解字套装全五册/2521-2700.md#@冖%20mì) 覆盖","x":480,"y":-720,"width":250,"height":60,"color":"1"},
+		{"id":"ce2b94f928bb54d6","type":"text","text":"[@冡 ménɡ](说文解字套装全五册/2521-2700.md#@冡%20ménɡ) 盖住 今蒙","x":800,"y":-780,"width":250,"height":60},
+		{"id":"4bab0e6ada596aff","type":"text","text":"[@冠 ɡuān](说文解字套装全五册/2521-2700.md#@冠%20ɡuān)","x":800,"y":-660,"width":250,"height":60},
+		{"id":"29e2beb0381dbb8a","type":"text","text":"[@网 wǎnɡ](说文解字套装全五册/2521-2700.md#@网%20wǎnɡ)","x":677,"y":-28,"width":250,"height":60,"color":"1"},
+		{"id":"e6ad5d9dc1b1c3f3","x":-520,"y":-360,"width":250,"height":60,"color":"1","type":"text","text":"[@ 門 mén](说文解字套装全五册/3961-4140.md#@%20門%20mén)"}
 	],
 	"edges":[
 		{"id":"cb8b5f253d926812","fromNode":"bb05dfa0cf09dc66","fromSide":"left","toNode":"a0dcb7b618a3aebe","toSide":"right"},
 		{"id":"6c76b65d169a886f","fromNode":"a0dcb7b618a3aebe","fromSide":"bottom","toNode":"a1d9d4c5188bf699","toSide":"top"},
-		{"id":"d4805211662cd0fe","fromNode":"8aba80ab702098f5","fromSide":"right","toNode":"9d4fb43cc70ab85d","toSide":"left"}
+		{"id":"d4805211662cd0fe","fromNode":"8aba80ab702098f5","fromSide":"right","toNode":"9d4fb43cc70ab85d","toSide":"left"},
+		{"id":"cfac11da33599fe5","fromNode":"9ee126fce54543cc","fromSide":"right","toNode":"ce2b94f928bb54d6","toSide":"left"},
+		{"id":"1e89e10b56801acf","fromNode":"9ee126fce54543cc","fromSide":"right","toNode":"4bab0e6ada596aff","toSide":"left"}
 	]
 }

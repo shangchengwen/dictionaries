@@ -1,5 +1,6 @@
 [
   "obsidian-git",
   "custom-font-loader",
-  "obsidian-quiet-outline"
+  "obsidian-quiet-outline",
+  "templater-obsidian"
 ]

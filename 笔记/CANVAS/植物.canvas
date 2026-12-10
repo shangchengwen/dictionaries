@@ -36,7 +36,8 @@
 		{"id":"21b6a43ab824ae1c","type":"text","text":"会意","x":-1465,"y":-410,"width":250,"height":60,"color":"3"},
 		{"id":"cc30670149ef9e65","type":"text","text":"形声","x":-1465,"y":-350,"width":250,"height":60,"color":"4"},
 		{"id":"06186932c6adebc8","type":"text","text":"假借","x":-1465,"y":-290,"width":250,"height":60,"color":"5"},
-		{"id":"924446ccfef716e2","type":"text","text":"转注","x":-1465,"y":-230,"width":250,"height":60,"color":"6"}
+		{"id":"924446ccfef716e2","type":"text","text":"转注","x":-1465,"y":-230,"width":250,"height":60,"color":"6"},
+		{"id":"1b58af81d45d17b2","x":99,"y":-600,"width":250,"height":60,"color":"1","type":"text","text":"[@丩 jiū](说文解字套装全五册/0721-0900.md#@丩%20jiū) 相互纠缠"}
 	],
 	"edges":[
 		{"id":"25b204fe2ecd46eb","fromNode":"481512c9ab158430","fromSide":"bottom","toNode":"26cdfc145bd28294","toSide":"top"},

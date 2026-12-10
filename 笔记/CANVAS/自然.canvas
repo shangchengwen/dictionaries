@@ -21,9 +21,11 @@
 		{"id":"ca112816eb8f22a2","type":"text","text":"[@川 chuān](说文解字套装全五册/3781-3960.md#@川%20chuān)","x":440,"y":280,"width":250,"height":60,"color":"1"},
 		{"id":"4c1608d800e49d23","type":"text","text":"[@水 shuǐ](说文解字套装全五册/3601-3780.md#@水%20shuǐ)","x":440,"y":400,"width":250,"height":60,"color":"1"},
 		{"id":"94ec9c3fa276cef0","type":"text","text":"[@火 huǒ](说文解字套装全五册/3241-3420.md#@火%20huǒ)","x":760,"y":400,"width":250,"height":60,"color":"1"},
-		{"id":"33fa5a8aff2bd9ac","x":440,"y":520,"width":250,"height":60,"color":"1","type":"text","text":"[@仌 bīng](说文解字套装全五册/3961-4140.md#@仌%20bīng)"},
+		{"id":"33fa5a8aff2bd9ac","type":"text","text":"[@仌 bīng](说文解字套装全五册/3961-4140.md#@仌%20bīng)","x":440,"y":520,"width":250,"height":60,"color":"1"},
 		{"id":"7bf499db99a67bf5","type":"text","text":"[@巜 kuài](说文解字套装全五册/3781-3960.md#@巜%20kuài)","x":440,"y":640,"width":250,"height":60,"color":"1"},
-		{"id":"1752c572a5a7b4cb","x":120,"y":280,"width":250,"height":60,"color":"1","type":"text","text":"[@谷 gǔ](说文解字套装全五册/3961-4140.md#@谷%20gǔ)"}
+		{"id":"1752c572a5a7b4cb","type":"text","text":"[@谷 gǔ](说文解字套装全五册/3961-4140.md#@谷%20gǔ)","x":120,"y":280,"width":250,"height":60,"color":"1"},
+		{"id":"5dde1b13f2bb06b8","type":"text","text":"[@气 qì](说文解字套装全五册/0001-0180.md#@气%20qì)","x":-599,"y":80,"width":250,"height":60,"color":"1"},
+		{"id":"0386e24325a77225","x":-1339,"y":275,"width":250,"height":60,"type":"text","text":"[@二 èr](说文解字套装全五册/4681-4860.md#@二%20èr) 表示地的数字"}
 	],
 	"edges":[
 		{"id":"d6aec0dad1b95d2b","fromNode":"a69df8b1492ad235","fromSide":"left","toNode":"a72ee093cad273a8","toSide":"right"},
