@@ -1,20 +1,34 @@
 {
 	"nodes":[
-		{"id":"1ad9801c8acfd3fd","type":"text","text":"[@卜 bǔ](说文解字套装全五册/1081-1260.md#@卜%20bǔ)","x":-178,"y":-40,"width":250,"height":60,"color":"1"},
-		{"id":"657555c319cc1b10","type":"text","text":"[@爻 yáo](说文解字套装全五册/1081-1260.md#@爻%20yáo)","x":-178,"y":60,"width":250,"height":60,"color":"1"},
-		{"id":"2baf082e879f4836","type":"text","text":"[@示 shì](说文解字套装全五册/0001-0180.md#@示%20shì)","x":-178,"y":160,"width":250,"height":60,"color":"1"},
-		{"id":"50d5298369fc7d80","type":"text","text":"[@文 wén](说文解字套装全五册/2881-3060.md#@文%20wén)","x":260,"y":-40,"width":250,"height":60,"color":"1"},
-		{"id":"dc613ee274049508","type":"text","text":"[@字 zì](说文解字套装全五册/5041-5220.md#@字%20zì)","x":260,"y":60,"width":250,"height":60,"color":"3"},
-		{"id":"3229eee463dfa153","type":"text","text":"[@册@冊 cè](说文解字套装全五册/0721-0900.md#@册@冊%20cè)","x":260,"y":220,"width":250,"height":60,"color":"1"},
-		{"id":"175932f37684a93d","x":640,"y":-40,"width":250,"height":60,"color":"1","type":"text","text":"[@聿 yù](说文解字套装全五册/0901-1080.md#@聿%20yù)"},
-		{"id":"198803115c2c26d5","x":1000,"y":-40,"width":250,"height":60,"color":"3","type":"text","text":"[@笔@筆 bǐ](说文解字套装全五册/0901-1080.md#@笔@筆%20bǐ)"},
-		{"id":"0bddbd3e4501a5fc","x":10,"y":-400,"width":250,"height":60,"type":"text","text":"[@乀 fú](说文解字套装全五册/4321-4500.md#@乀%20fú)"},
-		{"id":"e8e27e5a446183d9","x":300,"y":-400,"width":250,"height":60,"type":"text","text":"[@丿 bì](说文解字套装全五册/4321-4500.md#@丿%20bì)"},
-		{"id":"3cb527c612aa799e","x":135,"y":-280,"width":250,"height":60,"type":"text","text":"[@乂 yì](说文解字套装全五册/4321-4500.md#@乂%20yì)"}
+		{"id":"1ad9801c8acfd3fd","type":"text","text":"[@卜 bǔ](说文解字套装全五册/1081-1260.md#@卜%20bǔ) <span class=\"font-orac\" style=\"font-size: 2em;\">卜</span> <span class=\"font-seal\" style=\"font-size: 2em;\">卜</span>\n卜，火灼裂龟甲","x":-178,"y":-80,"width":250,"height":100,"color":"1"},
+		{"id":"657555c319cc1b10","type":"text","text":"[@爻 yáo](说文解字套装全五册/1081-1260.md#@爻%20yáo) <span class=\"font-orac\" style=\"font-size: 2em;\">爻</span> <span class=\"font-seal\" style=\"font-size: 2em;\">爻</span>\n爻，交错","x":-178,"y":60,"width":250,"height":110,"color":"1"},
+		{"id":"50d5298369fc7d80","type":"text","text":"[@文 wén](说文解字套装全五册/2881-3060.md#@文%20wén) <span class=\"font-orac\" style=\"font-size: 2em;\">文</span> <span class=\"font-seal\" style=\"font-size: 2em;\">文</span>\n文，交错刻画以成花纹","x":260,"y":-40,"width":280,"height":100,"color":"1"},
+		{"id":"175932f37684a93d","type":"text","text":"[@聿 yù](说文解字套装全五册/0901-1080.md#@聿%20yù) <span class=\"font-orac\" style=\"font-size: 2em;\">聿</span><span class=\"font-seal\" style=\"font-size: 2em;\">聿</span>\n用来书写的笔","x":640,"y":-40,"width":250,"height":100,"color":"1"},
+		{"id":"198803115c2c26d5","type":"text","text":"[@笔@筆 bǐ](说文解字套装全五册/0901-1080.md#@笔@筆%20bǐ) <span class=\"font-orac\" style=\"font-size: 2em;\">筆</span> <span class=\"font-seal\" style=\"font-size: 2em;\">筆</span>\n由聿、由竹会意","x":1000,"y":-80,"width":268,"height":120,"color":"3"},
+		{"id":"0bddbd3e4501a5fc","type":"text","text":"[@乀 fú](说文解字套装全五册/4321-4500.md#@乀%20fú) <span class=\"font-orac\" style=\"font-size: 2em;\">乀</span> <span class=\"font-seal\" style=\"font-size: 2em;\">乀</span>","x":10,"y":-400,"width":250,"height":60},
+		{"id":"e8e27e5a446183d9","type":"text","text":"[@丿 bì](说文解字套装全五册/4321-4500.md#@丿%20bì)  <span class=\"font-orac\" style=\"font-size: 2em;\">丿</span> <span class=\"font-seal\" style=\"font-size: 2em;\">丿</span>","x":300,"y":-400,"width":240,"height":60},
+		{"id":"3cb527c612aa799e","type":"text","text":"[@乂 yì](说文解字套装全五册/4321-4500.md#@乂%20yì) <span class=\"font-orac\" style=\"font-size: 2em;\">乂</span> <span class=\"font-seal\" style=\"font-size: 2em;\">乂</span>\n乂，割草。由丿、由乀互相交叉","x":135,"y":-280,"width":290,"height":140},
+		{"id":"ca103e5be6af417d","type":"text","text":"[@典 diǎn](说文解字套装全五册/1441-1620.md#@典%20diǎn) <span class=\"font-orac\" style=\"font-size: 2em;\">典</span> <span class=\"font-seal\" style=\"font-size: 2em;\">典</span>\n五帝的书冊","x":260,"y":460,"width":250,"height":100},
+		{"id":"3229eee463dfa153","type":"text","text":"[@册@冊 cè](说文解字套装全五册/0721-0900.md#@册@冊%20cè) <span class=\"font-orac\" style=\"font-size: 2em;\">冊</span> <span class=\"font-seal\" style=\"font-size: 2em;\">冊</span>\n象编简之形","x":260,"y":280,"width":250,"height":100,"color":"1"},
+		{"id":"c6c5be37d6a7dcbe","type":"text","text":"[@书@書 shū](说文解字套装全五册/0901-1080.md#@书@書%20shū) <span class=\"font-orac\" style=\"font-size: 2em;\">書</span> <span class=\"font-seal\" style=\"font-size: 2em;\">書</span>\n写在竹帛上。从聿，者声。","x":1000,"y":80,"width":331,"height":110,"color":"4"},
+		{"id":"78c907fc57f56fa3","type":"text","text":"象形","x":640,"y":-640,"width":250,"height":60,"color":"1"},
+		{"id":"72d2f67f1eb81870","type":"text","text":"指示","x":640,"y":-580,"width":250,"height":60,"color":"2"},
+		{"id":"6247805de643ab0e","type":"text","text":"会意","x":640,"y":-520,"width":250,"height":60,"color":"3"},
+		{"id":"ca5d19f07096a8d3","type":"text","text":"形声","x":640,"y":-460,"width":250,"height":60,"color":"4"},
+		{"id":"4f83fe4ae25837c3","type":"text","text":"假借","x":640,"y":-400,"width":250,"height":60,"color":"5"},
+		{"id":"95a566285897a49c","type":"text","text":"转注","x":640,"y":-340,"width":250,"height":60,"color":"6"},
+		{"id":"dc613ee274049508","type":"text","text":"[@字 zì](说文解字套装全五册/5041-5220.md#@字%20zì) <span class=\"font-orac\" style=\"font-size: 2em;\">字</span> <span class=\"font-seal\" style=\"font-size: 2em;\">字</span>\n字，生育","x":260,"y":120,"width":280,"height":100,"color":"3"},
+		{"id":"84d886b89d305ef4","x":1000,"y":240,"width":300,"height":100,"color":"3","type":"text","text":"[@画@畫 huà](说文解字套装全五册/0901-1080.md#@画@畫%20huà) <span class=\"font-orac\" style=\"font-size: 2em;\">畫</span> <span class=\"font-seal\" style=\"font-size: 2em;\">畫</span>\n畫，象田和四周的界畫"},
+		{"id":"2baf082e879f4836","type":"text","text":"[@示 shì](说文解字套装全五册/0001-0180.md#@示%20shì) <span class=\"font-orac\" style=\"font-size: 2em;\">示</span> <span class=\"font-seal\" style=\"font-size: 2em;\">示</span>\n从二，代表天上；三竖笔，分别代表日、月、星。人们观看天文图象，用来考察时世的变化。","x":-178,"y":220,"width":250,"height":240,"color":"1"},
+		{"id":"3537a30938a34df3","x":1460,"y":240,"width":316,"height":178,"color":"3","type":"text","text":"[@昼@晝 zhòu](说文解字套装全五册/0901-1080.md#@昼@晝%20zhòu) <span class=\"font-orac\" style=\"font-size: 2em;\">晝</span> <span class=\"font-seal\" style=\"font-size: 2em;\">晝</span>\n晝，从日出到日入的一段时间，与夜晚为界限。由畫省田、由日会意。"}
 	],
 	"edges":[
 		{"id":"f3df4d7bcad32dd6","fromNode":"175932f37684a93d","fromSide":"right","toNode":"198803115c2c26d5","toSide":"left"},
 		{"id":"10e437772a11acd6","fromNode":"0bddbd3e4501a5fc","fromSide":"bottom","toNode":"3cb527c612aa799e","toSide":"top"},
-		{"id":"9a588e8a70e91329","fromNode":"e8e27e5a446183d9","fromSide":"bottom","toNode":"3cb527c612aa799e","toSide":"top"}
+		{"id":"9a588e8a70e91329","fromNode":"e8e27e5a446183d9","fromSide":"bottom","toNode":"3cb527c612aa799e","toSide":"top"},
+		{"id":"827cdd94540281ec","fromNode":"3229eee463dfa153","fromSide":"bottom","toNode":"ca103e5be6af417d","toSide":"top"},
+		{"id":"9b60aec1c91b54ce","fromNode":"175932f37684a93d","fromSide":"right","toNode":"c6c5be37d6a7dcbe","toSide":"left"},
+		{"id":"f305e846839eb66b","fromNode":"175932f37684a93d","fromSide":"right","toNode":"84d886b89d305ef4","toSide":"left"},
+		{"id":"657e71edcb7114cf","fromNode":"84d886b89d305ef4","fromSide":"right","toNode":"3537a30938a34df3","toSide":"left"}
 	]
 }

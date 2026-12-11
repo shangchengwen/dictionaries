@@ -1,11 +1,5 @@
 {
 	"nodes":[
-		{"id":"ff8f10cb96ae3435","type":"text","text":"[@耒 lèi](说文解字套装全五册/1441-1620.md#@耒%20lèi)","x":-706,"y":20,"width":250,"height":60,"color":"1"},
-		{"id":"14be887b9f86c028","type":"text","text":"[@弓 gōng](说文解字套装全五册/4321-4500.md#@弓%20gōng)","x":-325,"y":20,"width":250,"height":60,"color":"1"},
-		{"id":"0af068808e5ca1a9","type":"text","text":"[@戉 yuè](说文解字套装全五册/4321-4500.md#@戉%20yuè)","x":-325,"y":120,"width":250,"height":60,"color":"1"},
-		{"id":"e3501f503599bd30","type":"text","text":"[@刀 dāo](说文解字套装全五册/1441-1620.md#@刀%20dāo)","x":-325,"y":-100,"width":250,"height":60,"color":"1"},
-		{"id":"d137c2227b45ad2b","type":"text","text":"[@亅 jué](说文解字套装全五册/4321-4500.md#@亅%20jué)","x":-325,"y":-230,"width":250,"height":60,"color":"1"},
-		{"id":"766598ed0017c1a2","type":"text","text":"[@戈 gē](说文解字套装全五册/4321-4500.md#@戈%20gē)","x":-325,"y":240,"width":250,"height":60,"color":"1"},
 		{"id":"f526b9eb8c0d9ed1","type":"text","text":"象形","x":-706,"y":-840,"width":250,"height":60,"color":"1"},
 		{"id":"c3afa971bd57fca3","type":"text","text":"指示","x":-706,"y":-780,"width":250,"height":60,"color":"2"},
 		{"id":"5f8c4bed6466b14f","type":"text","text":"会意","x":-706,"y":-720,"width":250,"height":60,"color":"3"},
@@ -14,10 +8,18 @@
 		{"id":"ccf0a080f67edcd9","type":"text","text":"转注","x":-706,"y":-540,"width":250,"height":60,"color":"6"},
 		{"id":"c484166698f910dc","type":"text","text":"农具","x":-706,"y":-360,"width":250,"height":60},
 		{"id":"e9ce03b847ca351e","type":"text","text":"武器","x":-325,"y":-360,"width":250,"height":60},
-		{"id":"5747095034d0664f","type":"text","text":"[@贝@貝 bèi](说文解字套装全五册/1981-2160.md#@贝@貝%20bèi)","x":-1140,"y":-249,"width":250,"height":60,"color":"1"},
 		{"id":"b1ef2747bd0fc285","type":"text","text":"计量","x":-1140,"y":-360,"width":250,"height":60},
-		{"id":"1d46b8270132a656","type":"text","text":"[@升 shēng](说文解字套装全五册/4861-5040.md#@升%20shēng)","x":-1140,"y":-130,"width":250,"height":60,"color":"1"},
-		{"id":"eab05c9ad950d36c","x":-1140,"y":-10,"width":250,"height":60,"color":"1","type":"text","text":"[@斗 dǒu](说文解字套装全五册/4861-5040.md#@斗%20dǒu)"}
+		{"id":"183374b7d9f66a23","type":"text","text":"[@盾 dùn](说文解字套装全五册/1081-1260.md#@盾%20dùn)  <span class=\"font-orac\" style=\"font-size: 2em;\">盾</span> <span class=\"font-seal\" style=\"font-size: 2em;\">盾</span>","x":0,"y":-230,"width":250,"height":60,"color":"1"},
+		{"id":"d137c2227b45ad2b","type":"text","text":"[@亅 jué](说文解字套装全五册/4321-4500.md#@亅%20jué) <span class=\"font-orac\" style=\"font-size: 2em;\">亅</span> <span class=\"font-seal\" style=\"font-size: 2em;\">亅</span>","x":440,"y":-230,"width":250,"height":60,"color":"1"},
+		{"id":"e3501f503599bd30","type":"text","text":"[@刀 dāo](说文解字套装全五册/1441-1620.md#@刀%20dāo) <span class=\"font-orac\" style=\"font-size: 2em;\">刀</span> <span class=\"font-seal\" style=\"font-size: 2em;\">刀</span>","x":-325,"y":-230,"width":250,"height":60,"color":"1"},
+		{"id":"14be887b9f86c028","type":"text","text":"[@弓 gōng](说文解字套装全五册/4321-4500.md#@弓%20gōng) <span class=\"font-orac\" style=\"font-size: 2em;\">弓</span> <span class=\"font-seal\" style=\"font-size: 2em;\">弓</span>","x":-325,"y":-110,"width":250,"height":60,"color":"1"},
+		{"id":"0af068808e5ca1a9","type":"text","text":"[@戉 yuè](说文解字套装全五册/4321-4500.md#@戉%20yuè) <span class=\"font-orac\" style=\"font-size: 2em;\">戉</span> <span class=\"font-seal\" style=\"font-size: 2em;\">戉</span>","x":-325,"y":-10,"width":250,"height":60,"color":"1"},
+		{"id":"766598ed0017c1a2","type":"text","text":"[@戈 gē](说文解字套装全五册/4321-4500.md#@戈%20gē) <span class=\"font-orac\" style=\"font-size: 2em;\">戈</span><span class=\"font-seal\" style=\"font-size: 2em;\">戈</span>","x":-325,"y":110,"width":250,"height":60,"color":"1"},
+		{"id":"ff8f10cb96ae3435","type":"text","text":"[@耒 lèi](说文解字套装全五册/1441-1620.md#@耒%20lèi) <span class=\"font-orac\" style=\"font-size: 2em;\">耒</span><span class=\"font-seal\" style=\"font-size: 2em;\">耒</span>\n手耕时期的曲木","x":-706,"y":-250,"width":250,"height":120,"color":"1"},
+		{"id":"5747095034d0664f","type":"text","text":"[@贝@貝 bèi](说文解字套装全五册/1981-2160.md#@贝@貝%20bèi) <span class=\"font-orac\" style=\"font-size: 2em;\">貝</span> <span class=\"font-seal\" style=\"font-size: 2em;\">貝</span>","x":-1520,"y":-240,"width":280,"height":89,"color":"1"},
+		{"id":"1d46b8270132a656","type":"text","text":"[@升 shēng](说文解字套装全五册/4861-5040.md#@升%20shēng) <span class=\"font-orac\" style=\"font-size: 2em;\">升</span> <span class=\"font-seal\" style=\"font-size: 2em;\">升</span>\n升，二十龠","x":-1140,"y":-240,"width":250,"height":120,"color":"1"},
+		{"id":"eab05c9ad950d36c","type":"text","text":"[@斗 dǒu](说文解字套装全五册/4861-5040.md#@斗%20dǒu) <span class=\"font-orac\" style=\"font-size: 2em;\">斗</span> <span class=\"font-seal\" style=\"font-size: 2em;\">斗</span>\n斗，它的容积是十升","x":-1140,"y":40,"width":250,"height":120,"color":"1"},
+		{"id":"2779b9d94259e0fa","x":-1263,"y":249,"width":557,"height":231,"type":"text","text":"标准汉制（新莽嘉量、《汉书・律历志》）\n**进位规则**：这套量制以黄钟之龠为基准。一龠就是黄钟律管定出的容积（容 1200 粒中等秬黍）；“合” 是把两个龠合在一起，所以是二龠为合；合到升用十进制，十合进一升，于是得到二十龠为一升。不是随便定的，是 “二龠成合、十合成升” 两套进位叠加出来的结果。"}
 	],
 	"edges":[]
 }
