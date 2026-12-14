@@ -19,7 +19,8 @@
 		{"id":"5747095034d0664f","type":"text","text":"[@贝@貝 bèi](说文解字套装全五册/1981-2160.md#@贝@貝%20bèi) <span class=\"font-orac\" style=\"font-size: 2em;\">貝</span> <span class=\"font-seal\" style=\"font-size: 2em;\">貝</span>","x":-1520,"y":-240,"width":280,"height":89,"color":"1"},
 		{"id":"1d46b8270132a656","type":"text","text":"[@升 shēng](说文解字套装全五册/4861-5040.md#@升%20shēng) <span class=\"font-orac\" style=\"font-size: 2em;\">升</span> <span class=\"font-seal\" style=\"font-size: 2em;\">升</span>\n升，二十龠","x":-1140,"y":-240,"width":250,"height":120,"color":"1"},
 		{"id":"eab05c9ad950d36c","type":"text","text":"[@斗 dǒu](说文解字套装全五册/4861-5040.md#@斗%20dǒu) <span class=\"font-orac\" style=\"font-size: 2em;\">斗</span> <span class=\"font-seal\" style=\"font-size: 2em;\">斗</span>\n斗，它的容积是十升","x":-1140,"y":40,"width":250,"height":120,"color":"1"},
-		{"id":"2779b9d94259e0fa","x":-1263,"y":249,"width":557,"height":231,"type":"text","text":"标准汉制（新莽嘉量、《汉书・律历志》）\n**进位规则**：这套量制以黄钟之龠为基准。一龠就是黄钟律管定出的容积（容 1200 粒中等秬黍）；“合” 是把两个龠合在一起，所以是二龠为合；合到升用十进制，十合进一升，于是得到二十龠为一升。不是随便定的，是 “二龠成合、十合成升” 两套进位叠加出来的结果。"}
+		{"id":"2779b9d94259e0fa","type":"text","text":"标准汉制（新莽嘉量、《汉书・律历志》）\n**进位规则**：这套量制以黄钟之龠为基准。一龠就是黄钟律管定出的容积（容 1200 粒中等秬黍）；“合” 是把两个龠合在一起，所以是二龠为合；合到升用十进制，十合进一升，于是得到二十龠为一升。不是随便定的，是 “二龠成合、十合成升” 两套进位叠加出来的结果。","x":-1263,"y":249,"width":557,"height":231},
+		{"id":"69d76e2bc0ae8ff7","type":"text","text":"[@网 wǎnɡ](说文解字套装全五册/2521-2700.md#@网%20wǎnɡ) <span class=\"font-orac\" style=\"font-size: 2em;\">网</span><span class=\"font-seal\" style=\"font-size: 2em;\">网</span>","x":-706,"y":-18,"width":228,"height":76,"color":"1"}
 	],
 	"edges":[]
 }

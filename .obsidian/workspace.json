@@ -8,32 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "fc76499deb3c6c9b",
+            "id": "2bc50ed3b57adb99",
             "type": "leaf",
             "state": {
               "type": "canvas",
               "state": {
-                "file": "笔记/CANVAS/自然.canvas",
+                "file": "笔记/CANVAS/颜色.canvas",
                 "viewState": {
-                  "x": -181.68303443416153,
-                  "y": 431.516514505372,
-                  "zoom": -0.975275759294423
+                  "x": -466.7070203694945,
+                  "y": 83.74844545927682,
+                  "zoom": -0.07565164323324824
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "自然"
-            }
-          },
-          {
-            "id": "2bc50ed3b57adb99",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "说文解字套装全五册/0541-0720.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "0541-0720"
+              "title": "颜色"
             }
           },
           {
@@ -78,7 +66,8 @@
               "title": "说文解字"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "d7e06689a90e545b",
@@ -90,30 +79,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "说文解字套装全五册/4861-5040.md",
+                "file": "说文解字套装全五册/1801-1980.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4861-5040"
-            }
-          },
-          {
-            "id": "494caaee4ea7bfba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "说文解字套装全五册/4321-4500.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "4321-4500"
+              "title": "1801-1980"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -147,7 +121,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "@民",
+                "query": "橙",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -218,7 +192,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "笔记/CANVAS/自然.canvas",
+                "file": "笔记/工具.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -279,7 +253,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "说文解字套装全五册/2701-2880.md",
+                "file": "笔记/工具.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -287,12 +261,24 @@
               "icon": "lucide-list",
               "title": "大纲"
             }
+          },
+          {
+            "id": "eeaf8ec4ab635387",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 498.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -309,50 +295,50 @@
   },
   "active": "774daa82e1cc12b3",
   "lastOpenFiles": [
-    "笔记/CANVAS/人.canvas",
-    "说文解字套装全五册/4321-4500.md",
-    "说文解字套装全五册/2161-2340.md",
-    "说文解字套装全五册/2341-2520.md",
+    "笔记/CANVAS/颜色.canvas",
+    "说文解字套装全五册/1801-1980.md",
+    "说文解字套装全五册/3061-3240.md",
     "笔记/工具.md",
+    "说文解字套装全五册/3421-3600.md",
+    "说文解字套装全五册/4861-5040.md",
+    "说文解字套装全五册/4501-4680.md",
+    "说文解字套装全五册/3961-4140.md",
+    "笔记/CANVAS/四方部落.canvas",
+    "笔记/CANVAS/人.canvas",
+    "笔记/CANVAS/工具武器.canvas",
+    "笔记/CANVAS/房屋农田.canvas",
+    "笔记/CANVAS/动物.canvas",
+    "说文解字套装全五册/0000目录.md",
+    "说文解字套装全五册/1621-1800.md",
+    "汉字简化字与繁体字对照字典/001-180.md",
+    "笔记/CANVAS/祭祀文字.canvas",
+    "笔记/CANVAS/植物.canvas",
+    "笔记/CANVAS/自然.canvas",
+    "说文解字套装全五册/2701-2880.pdf",
+    "说文解字套装全五册/2881-3060.md",
+    "说文解字套装全五册/3241-3420.md",
+    "niè-.md",
+    "说文解字套装全五册/2701-2880.md",
+    "说文解字套装全五册/5041-5220.md",
+    "说文解字套装全五册/4681-4860.pdf",
+    "说文解字套装全五册/4681-4860.md",
+    "说文解字套装全五册/0541-0720.pdf",
+    "说文解字套装全五册/1261-1440.md",
+    "说文解字套装全五册/2161-2340.md",
+    "说文解字套装全五册/1981-2160.md",
+    "说文解字套装全五册/2341-2520.md",
+    "说文解字套装全五册/0721-0900.md",
+    "说文解字套装全五册/4321-4500.md",
     "说文解字套装全五册/0361-0540.md",
     "汉字简化字与繁体字对照字典/181-324.md",
     "说文解字套装全五册/0001-0180.md",
-    "说文解字套装全五册/0541-0720.md",
-    "说文解字套装全五册/0541-0720.pdf",
     "说文解字套装全五册/0721-0900.pdf",
-    "笔记/CANVAS/自然.canvas",
-    "说文解字套装全五册/3241-3420.md",
-    "说文解字套装全五册/3421-3600.md",
-    "说文解字套装全五册/3961-4140.md",
-    "说文解字套装全五册/4501-4680.md",
-    "说文解字套装全五册/1621-1800.md",
-    "笔记/CANVAS/工具武器.canvas",
-    "笔记/CANVAS/动物.canvas",
-    "说文解字套装全五册/3061-3240.md",
-    "说文解字套装全五册/2881-3060.md",
-    "说文解字套装全五册/0721-0900.md",
-    "说文解字套装全五册/1261-1440.md",
     "说文解字套装全五册/1621-1800.pdf",
-    "说文解字套装全五册/4861-5040.md",
-    "说文解字套装全五册/1441-1620.md",
-    "说文解字套装全五册/0901-1080.md",
-    "说文解字套装全五册/1081-1260.md",
-    "笔记/CANVAS/房屋农田.canvas",
-    "笔记/CANVAS/祭祀文字.canvas",
-    "说文解字套装全五册/0000目录.md",
-    "说文解字套装全五册/3781-3960.md",
-    "说文解字套装全五册/5041-5220.md",
-    "说文解字套装全五册/1981-2160.md",
     "说文解字套装全五册/2341-2520.pdf",
-    "笔记/CANVAS/颜色.canvas",
     "说文解字套装全五册/0001-0180.pdf",
-    "笔记/CANVAS/植物.canvas",
     "说文解字套装全五册/2521-2700.pdf",
     "说文解字套装全五册/3961-4140.pdf",
-    "笔记/CANVAS/四方部落.canvas",
     "说文解字套装全五册/3241-3420.pdf",
-    "笔记/CANVAS",
-    "说文解字套装全五册/1981-2160.pdf",
     "笔记/屮.canvas",
     "汉字简化字与繁体字对照字典提取md/汉字简化字与繁体字对照字典.苏培成编著.中信出-001-180.pdf-06538c53-7faa-47ca-9d79-889e2a59951a/images/5a3e8f771c8e7e29a967abf683a5da1ce63d2a1e3b573395dc8192c4b7effa06.jpg",
     "说文解字套装全五册/《说文解字套装全五册》[全本全注全译]-5581-5666.pdf-d39ebe58-1acd-4958-b392-2d71c25c32c8/images/fea77dc888ab327e7d3239d5854dfca9fff0c258ed00b17467e585d180ac6dbf.jpg",
