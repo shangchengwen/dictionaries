@@ -2,14 +2,20 @@
 	"nodes":[
 		{"id":"38e3834c6a17e27e","type":"text","text":"[@赤 chì](说文解字套装全五册/3421-3600.md#@赤%20chì) <span class=\"font-orac\" style=\"font-size: 2em;\">赤</span> <span class=\"font-seal\" style=\"font-size: 2em;\">赤</span>\n由大、由火会意\n由炎、土会意","x":-160,"y":-519,"width":250,"height":155,"color":"3"},
 		{"id":"3ba9a80fe955277f","type":"text","text":"[@红@紅 hóng](说文解字套装全五册/4501-4680.md#@红@紅%20hóng) \n丝织品呈浅赤色","x":204,"y":-364,"width":250,"height":74},
-		{"id":"bf8757c7d54acb64","type":"text","text":"[@紫 zǐ](说文解字套装全五册/4501-4680.md#@紫%20zǐ)\n丝织品呈青赤色","x":204,"y":80,"width":250,"height":74},
-		{"id":"1f42de3343568bef","x":204,"y":-96,"width":250,"height":74,"type":"text","text":"[@绿@緑 lǜ](说文解字套装全五册/4501-4680.md#@绿@緑%20lǜ)\n线织品呈青黄色"},
-		{"id":"b5f528e0f18d741c","x":204,"y":-252,"width":250,"height":74,"type":"text","text":"[@橙 chénɡ](说文解字套装全五册/1801-1980.md#@橙%20chénɡ)\n橘树一类"},
-		{"id":"30937b05cbd7016d","x":-220,"y":-96,"width":310,"height":176,"color":"3","type":"text","text":"[@黄@黃 huáng](说文解字套装全五册/4861-5040.md#@黄@黃%20huáng) <span class=\"font-orac\" style=\"font-size: 2em;\">黃</span> <span class=\"font-seal\" style=\"font-size: 2em;\">黃</span>\n黃，土地的颜色。由田、由炗会意，炗也表声。炗，古文光字。"},
+		{"id":"b5f528e0f18d741c","type":"text","text":"[@橙 chénɡ](说文解字套装全五册/1801-1980.md#@橙%20chénɡ)\n橘树一类","x":204,"y":-252,"width":250,"height":74},
+		{"id":"30937b05cbd7016d","type":"text","text":"[@黄@黃 huáng](说文解字套装全五册/4861-5040.md#@黄@黃%20huáng) <span class=\"font-orac\" style=\"font-size: 2em;\">黃</span> <span class=\"font-seal\" style=\"font-size: 2em;\">黃</span>\n黃，土地的颜色。由田、由炗会意，炗也表声。炗，古文光字。","x":-220,"y":-96,"width":310,"height":176,"color":"3"},
 		{"id":"72c6f1c3b20b53a3","type":"text","text":"[@褐 hè](说文解字套装全五册/2701-2880.md#@褐%20hè)","x":620,"y":-96,"width":250,"height":60},
 		{"id":"5910575049d84b62","type":"text","text":"[@青 qīnɡ](说文解字套装全五册/1621-1800.md#@青%20qīnɡ) <span class=\"font-orac\" style=\"font-size: 2em;\">青</span> <span class=\"font-seal\" style=\"font-size: 2em;\">青</span>\n青，代表东方的颜色。木生火，丹、火都是赤色，所以由生、丹会意。","x":-235,"y":-290,"width":400,"height":150,"color":"3"},
-		{"id":"3d8cae61db3600a0","x":-680,"y":-148,"width":288,"height":104,"type":"text","text":"[@光@灮 guāng](说文解字套装全五册/3421-3600.md#@光@灮%20guāng) <span class=\"font-orac\" style=\"font-size: 2em;\">光</span> <span class=\"font-seal\" style=\"font-size: 2em;\">光</span>\n从火在人上，光明意也"},
-		{"id":"fad7d32177b03e62","x":-661,"y":-8,"width":250,"height":116,"type":"text","text":"[@庶 shù](说文解字套装全五册/3061-3240.md#@庶%20shù) <span class=\"font-orac\" style=\"font-size: 2em;\">庶</span> <span class=\"font-seal\" style=\"font-size: 2em;\">庶</span>\n庶，屋下光彩众多"}
+		{"id":"1f42de3343568bef","type":"text","text":"[@绿@緑 lǜ](说文解字套装全五册/4501-4680.md#@绿@緑%20lǜ)\n线织品呈青黄色","x":204,"y":160,"width":250,"height":74},
+		{"id":"26d3919459497862","type":"text","text":"[@蓝@藍 lán](说文解字套装全五册/0181-0360.md#@蓝@藍%20lán) \n藍，染青色的草","x":204,"y":260,"width":250,"height":74},
+		{"id":"c8e9c54aaa98015a","type":"text","text":"靛\n汉代有蓝、青、澱，但是还没有造出 “青 + 定” 这个专门写蓝染料的「靛」，所以《说文》不见。","x":204,"y":360,"width":376,"height":160},
+		{"id":"bf8757c7d54acb64","type":"text","text":"[@紫 zǐ](说文解字套装全五册/4501-4680.md#@紫%20zǐ)\n丝织品呈青赤色","x":204,"y":540,"width":250,"height":74},
+		{"id":"20349874d83b151d","type":"text","text":"**现代常用七色（牛顿的分法）**：红、橙、黄、绿、蓝、靛、紫（ROYGBIV）","x":165,"y":-740,"width":428,"height":66},
+		{"id":"4ff73958e25b3ec6","type":"text","text":"[@虹 hóng](说文解字套装全五册/4681-4860.md#@虹%20hóng) <span class=\"font-orac\" style=\"font-size: 2em;\">虹</span> <span class=\"font-seal\" style=\"font-size: 2em;\">虹</span>","x":204,"y":-579,"width":250,"height":76},
+		{"id":"fad7d32177b03e62","type":"text","text":"[@庶 shù](说文解字套装全五册/3061-3240.md#@庶%20shù) <span class=\"font-orac\" style=\"font-size: 2em;\">庶</span> <span class=\"font-seal\" style=\"font-size: 2em;\">庶</span>\n庶，屋下光彩众多","x":-786,"y":144,"width":250,"height":116},
+		{"id":"3d8cae61db3600a0","type":"text","text":"[@光@灮 guāng](说文解字套装全五册/3421-3600.md#@光@灮%20guāng) <span class=\"font-orac\" style=\"font-size: 2em;\">光</span> <span class=\"font-seal\" style=\"font-size: 2em;\">光</span>\n从火在人上，光明意也","x":-824,"y":-140,"width":288,"height":104},
+		{"id":"f2ae96f9768b23a6","x":-536,"y":-608,"width":250,"height":135,"type":"text","text":"[@白 bái](说文解字套装全五册/2521-2700.md#@白%20bái) <span class=\"font-orac\" style=\"font-size: 2em;\">白</span> <span class=\"font-seal\" style=\"font-size: 2em;\">白</span>\n繁彩褪去，剩下素白"},
+		{"id":"3ff569e9845c19cd","x":-536,"y":-432,"width":250,"height":142,"type":"text","text":"[@黑 hēi](说文解字套装全五册/3421-3600.md#@黑%20hēi) <span class=\"font-orac\" style=\"font-size: 2em;\">黑</span> <span class=\"font-seal\" style=\"font-size: 2em;\">黑</span>\n黑，被火熏成的颜色"}
 	],
 	"edges":[
 		{"id":"35bf6a4aa4f74b14","fromNode":"3d8cae61db3600a0","fromSide":"bottom","toNode":"fad7d32177b03e62","toSide":"top"},

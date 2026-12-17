@@ -14,7 +14,6 @@
 		{"id":"df2c968dd3391d96","type":"text","text":"转注","x":-364,"y":-376,"width":250,"height":60,"color":"6"},
 		{"id":"1742ba284bda5c6b","type":"text","text":"[@天 tiān](说文解字套装全五册/0001-0180.md#@天%20tiān) <span class=\"font-orac\" style=\"font-size: 2em;\">天</span> <span class=\"font-seal\" style=\"font-size: 2em;\">天</span>","x":-614,"y":-154,"width":250,"height":60,"color":"3"},
 		{"id":"092a7a7e09cf8f66","type":"text","text":"[@土 tǔ](说文解字套装全五册/4681-4860.md#@土%20tǔ) <span class=\"font-orac\" style=\"font-size: 2em;\">土</span> <span class=\"font-seal\" style=\"font-size: 2em;\">土</span>","x":-614,"y":280,"width":250,"height":60,"color":"1"},
-		{"id":"a69df8b1492ad235","type":"text","text":"甲文象玉块相连之形，上下均露出系玉的绳头。所连的玉块或三，或四，或五，后规范为三。楷书为了与“王”区别，在右边加了一点，写成“玉”","x":-243,"y":840,"width":360,"height":200},
 		{"id":"b26d6b465cbcac8f","type":"text","text":"各种墙 基 壁 垣","x":-849,"y":516,"width":250,"height":60},
 		{"id":"ca112816eb8f22a2","type":"text","text":"[@川 chuān](说文解字套装全五册/3781-3960.md#@川%20chuān) <span class=\"font-orac\" style=\"font-size: 2em;\">川</span> <span class=\"font-seal\" style=\"font-size: 2em;\">川</span>","x":440,"y":280,"width":250,"height":60,"color":"1"},
 		{"id":"4c1608d800e49d23","type":"text","text":"[@水 shuǐ](说文解字套装全五册/3601-3780.md#@水%20shuǐ) <span class=\"font-orac\" style=\"font-size: 2em;\">水</span> <span class=\"font-seal\" style=\"font-size: 2em;\">水</span>","x":440,"y":400,"width":250,"height":60,"color":"1"},
@@ -32,7 +31,12 @@
 		{"id":"1de42113e02d94ff","type":"text","text":"[@凤@鳳 fènɡ](说文解字套装全五册/1261-1440.md#@凤@鳳%20fènɡ) <span class=\"font-orac\" style=\"font-size: 2em;\">鳳</span> <span class=\"font-seal\" style=\"font-size: 2em;\">鳳</span>","x":-1171,"y":-40,"width":338,"height":62},
 		{"id":"e5457732bbd2a12e","type":"text","text":"[@风@風 fēng](说文解字套装全五册/4681-4860.md#@风@風%20fēng)  <span class=\"font-orac\" style=\"font-size: 2em;\">風</span> <span class=\"font-seal\" style=\"font-size: 2em;\">風</span>\n風吹动，虫产生，虫八天就变化成形\n甲骨文以鳳（凤）为風","x":-1171,"y":62,"width":394,"height":155},
 		{"id":"a0301b45f091ec29","type":"text","text":"[@鸟@鳥 niǎo](说文解字套装全五册/1261-1440.md#@鸟@鳥%20niǎo) <span class=\"font-orac\" style=\"font-size: 2em;\">鳥</span> <span class=\"font-seal\" style=\"font-size: 2em;\">鳥</span>","x":-1383,"y":-162,"width":284,"height":76,"color":"1"},
-		{"id":"10817b574d841b3e","x":-1027,"y":-162,"width":250,"height":76,"type":"text","text":"[@凡 fán](说文解字套装全五册/4681-4860.md#@凡%20fán) <span class=\"font-orac\" style=\"font-size: 2em;\">凡</span> <span class=\"font-seal\" style=\"font-size: 2em;\">凡</span>"}
+		{"id":"10817b574d841b3e","type":"text","text":"[@凡 fán](说文解字套装全五册/4681-4860.md#@凡%20fán) <span class=\"font-orac\" style=\"font-size: 2em;\">凡</span> <span class=\"font-seal\" style=\"font-size: 2em;\">凡</span>","x":-1027,"y":-162,"width":250,"height":76},
+		{"id":"1ac3cb19d195a9dd","type":"text","text":"[@虹 hóng](说文解字套装全五册/4681-4860.md#@虹%20hóng) <span class=\"font-orac\" style=\"font-size: 2em;\">虹</span> <span class=\"font-seal\" style=\"font-size: 2em;\">虹</span>\n䗖蝀，又叫虹","x":440,"y":80,"width":250,"height":116},
+		{"id":"75ddf73adaaa3a80","type":"text","text":"[@电@電 diàn](说文解字套装全五册/3961-4140.md#@电@電%20diàn)\n","x":1248,"y":76,"width":250,"height":64},
+		{"id":"2897e4d4d952e26e","type":"text","text":"[@雪@䨮 xuě](说文解字套装全五册/3961-4140.md#@雪@䨮%20xuě)","x":1248,"y":200,"width":250,"height":60},
+		{"id":"1d4cfa956790df58","type":"text","text":"[@丘 qiū](说文解字套装全五册/2701-2880.md#@丘%20qiū)  <span class=\"font-orac\" style=\"font-size: 2em;\">丘</span> <span class=\"font-seal\" style=\"font-size: 2em;\">丘</span>\n四方高而中央低下叫丘","x":112,"y":388,"width":266,"height":116,"color":"1"},
+		{"id":"a69df8b1492ad235","type":"text","text":"甲文象玉块相连之形，上下均露出系玉的绳头。所连的玉块或三，或四，或五，后规范为三。楷书为了与“王”区别，在右边加了一点，写成“玉”","x":154,"y":840,"width":360,"height":200}
 	],
 	"edges":[
 		{"id":"d6aec0dad1b95d2b","fromNode":"a69df8b1492ad235","fromSide":"left","toNode":"a72ee093cad273a8","toSide":"right"},
